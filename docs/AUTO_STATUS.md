@@ -2,18 +2,18 @@
 
 > تحديث آلي كل 6 ساعات، وعند تغييرات main. الاختبارات المحلية وفحص الموقع الحي نتيجتان منفصلتان.
 
-- آخر تحديث: 2026-12-03 07:05 UTC
+- آخر تحديث: 2026-12-04 07:51 UTC
 - الحدث: schedule
 - الفرع: main
-- Commit: d068b6718f7d789dacb60f343d284f8153a3d355 (https://github.com/Taha8880/Utilityra/commit/d068b6718f7d789dacb60f343d284f8153a3d355)
+- Commit: e2fa29a0eed18401a78cb82c221dd2bc30d8bc61 (https://github.com/Taha8880/Utilityra/commit/e2fa29a0eed18401a78cb82c221dd2bc30d8bc61)
 - بدأه: Taha8880
 - نتيجة npm test: success
 - نتيجة فحص الموقع الحي: success
-- سجل التشغيل: https://github.com/Taha8880/Utilityra/actions/runs/47054978183
+- سجل التشغيل: https://github.com/Taha8880/Utilityra/actions/runs/47292557182
 
 ## طلبات الدمج المفتوحة وقت آخر تشغيل
+- [#43 — Bump actions/setup-node from 4 to 6](https://github.com/Taha8880/Utilityra/pull/43) — فرع: dependabot/github_actions/actions/setup-node-6 — آخر تحديث: 2026-12-03T22:15:54Z
 - [#7 — chore(deps): bump actions/upload-artifact from 4 to 7](https://github.com/Taha8880/Utilityra/pull/7) — فرع: dependabot/github_actions/actions/upload-artifact-7 — آخر تحديث: 2026-10-24T01:54:35Z
-- [#3 — build(deps): bump actions/setup-node from 4 to 7](https://github.com/Taha8880/Utilityra/pull/3) — فرع: dependabot/github_actions/actions/setup-node-7 — آخر تحديث: 2026-10-26T20:30:41Z
 - [#2 — chore(deps): bump actions/checkout from 4 to 7](https://github.com/Taha8880/Utilityra/pull/2) — فرع: dependabot/github_actions/actions/checkout-7 — آخر تحديث: 2026-10-26T18:55:13Z
 
 ## الملفات التي تغيرت في هذا الـ commit
