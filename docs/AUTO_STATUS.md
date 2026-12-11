@@ -2,14 +2,14 @@
 
 > تحديث آلي كل 6 ساعات، وعند تغييرات main. الاختبارات المحلية وفحص الموقع الحي نتيجتان منفصلتان.
 
-- آخر تحديث: 2026-12-10 14:23 UTC
+- آخر تحديث: 2026-12-11 09:11 UTC
 - الحدث: schedule
 - الفرع: main
-- Commit: 18c7ff9a93ad70e19613e1300c56989d969d9b03 (https://github.com/Taha8880/Utilityra/commit/18c7ff9a93ad70e19613e1300c56989d969d9b03)
+- Commit: 6383daec7b03d8e057c4983c5d31c1d67e2536bd (https://github.com/Taha8880/Utilityra/commit/6383daec7b03d8e057c4983c5d31c1d67e2536bd)
 - بدأه: Taha8880
 - نتيجة npm test: success
 - نتيجة فحص الموقع الحي: success
-- سجل التشغيل: https://github.com/Taha8880/Utilityra/actions/runs/48567082393
+- سجل التشغيل: https://github.com/Taha8880/Utilityra/actions/runs/48751628862
 
 ## طلبات الدمج المفتوحة وقت آخر تشغيل
 - [#43 — Bump actions/setup-node from 4 to 6](https://github.com/Taha8880/Utilityra/pull/43) — فرع: dependabot/github_actions/actions/setup-node-6 — آخر تحديث: 2026-12-03T22:15:54Z
