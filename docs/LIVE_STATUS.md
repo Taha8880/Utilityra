@@ -1,16 +1,16 @@
-# Utilityra live check — 2026-12-28T16:37:10.355Z
+# Utilityra live check — 2026-12-29T01:48:56.730Z
 
 Site: https://utilityra.tavengers16.workers.dev
 
 | check | path | status | ms | result |
 |---|---|---|---|---|
-| home | `/` | 200 | 223 | PASS |
-| tools index | `/tools/` | 200 | 136 | PASS |
-| tool page | `/tools/word-counter/` | 200 | 141 | PASS |
-| ai tool page | `/tools/ai-summarizer/` | 200 | 84 | PASS |
-| sitemap | `/sitemap.xml` | 200 | 114 | PASS |
-| robots | `/robots.txt` | 200 | 114 | PASS |
-| ads.txt | `/ads.txt` | 200 | 109 | PASS |
-| health | `/health` | 200 | 36 | PASS |
-| 404 | `/definitely-missing-page-xyz/` | 404 | 85 | PASS |
-| legacy alias | `/tools/sort-lines` | 200 | 189 | PASS |
+| home | `/` | 200 | 131 | PASS |
+| tools index | `/tools/` | 200 | 52 | PASS |
+| tool page | `/tools/word-counter/` | 200 | 44 | PASS |
+| ai tool page | `/tools/ai-summarizer/` | 200 | 39 | PASS |
+| sitemap | `/sitemap.xml` | 200 | 74 | PASS |
+| robots | `/robots.txt` | 200 | 25 | PASS |
+| ads.txt | `/ads.txt` | 200 | 43 | PASS |
+| health | `/health` | 200 | 29 | PASS |
+| 404 | `/definitely-missing-page-xyz/` | 404 | 25 | PASS |
+| legacy alias | `/tools/sort-lines` | 200 | 90 | PASS |
